@@ -14,8 +14,8 @@
 
 ## Events plugins commands
 
-`NET lock` - block this event. Until the event is started by one player, the others can't start it.  
-`NET only [N]` - next event command will be run only for player `N`, where N - player number in party  
+* `NET lock` - block this event. Until the event is started by one player, the others can't start it.  
+* `NET only [N]` - next event command will be run only for player `N`, where N - player number in party  
 > Host (who started server) always player 1  
 
 **Examples**  
@@ -25,7 +25,15 @@
 > `NET only 2 A` - only for player with actor 2 (actor ID)  
 > `NET only 3|4 A` - only for player with actor 2 or 3  
 
-`NET except [N]` - same that `NET only` but contrariwise
+* `NET except [N]` - same that `NET only` but contrariwise
 
-⚠️ Page is under construction...
+* `NET sync` in ⚠️ `Global` event - stops the event and waits until other players are in this particular place of the event. Then the event continues.  
+* `NET sync` - synchronize particular command line (next below `NET sync`) between all players. `Depends on the event`. **Not works in Common Events**. 
 
+* `NET virtual` - same than NET sync for `non-global` simple events. Run same event command (next below 'NET virtual') for all players. _Does not depend on the current event_. **Can be used in Common Events**. Recommended for synchronization `self switches`, `switches` and `variables`.  
+
+
+***
+
+
+See also, 📄 [Event commands table](https://github.com/KageDesu/AlphaNET/wiki/Event-Commands-Table)
