@@ -29,10 +29,13 @@
 
 2. Customize plugin parameters  
 
-2. Leave in party only 1 actor - host actor (player 1 actor)  
+3. Leave in party only 1 actor - host actor (player 1 actor)  
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2018-10-20_20-15-10.png)  
 ⚠️ If you don do it, other player cannot connect to you!
 
-⚠️ ⚠️ ⚠️ Page under construction...
+## 👍 
+
+See also, [IP and Port settings](https://github.com/KageDesu/AlphaNET/wiki/IP-and-Port-configuration)
+
 
 
