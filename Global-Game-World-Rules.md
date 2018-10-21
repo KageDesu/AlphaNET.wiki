@@ -1,5 +1,7 @@
+* Server can be started only on game map scene  
 * Player who runs server - always be **Host** (player 1).  
-* Player who connect to the game - client (player N).  
+* Player can connect to the game only on game map scene (and host must be on game map scene too)  
+* Player who connect to the game - client (player N). 
 * The main game logic runs on the server. 
 * Server keeps game session data and world data _(like synchronized variables and switches)_
 * All players data (actor info, hp, mp, map switches, self switches...) also stored on server.  
