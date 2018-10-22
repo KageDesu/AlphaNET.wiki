@@ -1,3 +1,5 @@
+⚠️ Check [video guide](https://youtu.be/nr1EB7VINGg)
+
 ## Download plugin
 
 1. Find **Download** section on [Main](https://github.com/KageDesu/AlphaNET) page
