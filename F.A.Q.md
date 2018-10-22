@@ -1,12 +1,13 @@
 1. ### Where can I download the plugin?
 
-A download version will be available soon. Check my [Patreon Page](https://www.patreon.com/KageDesu) to not miss the news.
+[Check this page](https://github.com/KageDesu/AlphaNET/wiki/Download-and-install-guide)
 
 2. ### Where can I find more information?
 > 1. [Patreon Page](https://www.patreon.com/KageDesu)
 > 2. [Plugin WebPage](https://kagedesuworkshop.blogspot.com/p/alpha-net.html)
 > 3. [RPG Maker Web Forum Thread](https://forums.rpgmakerweb.com/index.php?threads/alpha-net-rpg-mv-multiplayer.92246/)
 > 4. [YouTube Channel](https://www.youtube.com/channel/UCA3R61ojF5vp5tGwJ1YqdgQ?) 
+> 5. [**Wiki Page**](https://github.com/KageDesu/AlphaNET/wiki)
 
 3. ### This is MMO?
 No
@@ -33,7 +34,7 @@ Access to server IP address if you want connect through internet or local networ
 In most cases yes, but may be problems with complex plugins. Custom battle systems plugins not supports!
 
 11. ### What about battle systems?
-Plugin support standard MV battle system.
+For now, plugin support only standard MV battle system.
 
 12. ### What about Yanfly's battle systems?
 If the Patreon goal is achieved, the plugin will receive extended support for plugins and Yanfly's battle systems
@@ -43,8 +44,8 @@ Plugin will support [Alpha ABS](https://kagedesuworkshop.blogspot.com/p/alpha-ab
 
 14. ### How can I implement a multiplayer game with this plugin?
 You can implement two game modes. 
-> 1. Cooperative game mode - all player in one party. You can use shared quests.
-> 2. Multiplayer game mode - every player for himself, PvP, players can be on different maps.
+> 1. [Cooperative game mode](https://github.com/KageDesu/AlphaNET/wiki/Cooperative-Game-Mode)
+> 2. Multiplayer game mode - every player for himself, PvP, players can be on different maps. *(in development)*
 
 15. ### Can players trade with each other?
 It is planned to do...
@@ -53,7 +54,14 @@ It is planned to do...
 It is planned to do...
 
 17. ### Save\Load game works?
-Yes, but it needs some works at the moment
+Yes, [read this](https://github.com/KageDesu/AlphaNET/wiki/Save-and-Load-game)
 
-18. ### What is Alpha.NET Pro ?
-It's Alpha NET plugin with special features and ABS. Only for my Patrons (develop tier and above)
+18. ### It free?  
+Free only for non-commercial use
+
+19. ### What is Alpha.NET Pro ?
+It's Alpha NET plugin with special features and ABS. Only for my Patrons (develop tier and above) and for commercial using (with license) 
+
+20. ### I want use this plugin in commercial project, what i need?
+Read [this page](https://github.com/KageDesu/AlphaNET/wiki/USE-FOR-COMMERCIAL)
+
