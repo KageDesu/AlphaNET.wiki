@@ -6,7 +6,7 @@
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/wiki/2018-10-20_20-19-46.png)
 
-2. Download last version  **Alpha_NET_build.js** from [Releases](https://github.com/KageDesu/AlphaNET/releases)
+2. Download last version  of **Alpha NET**
 
 **If you download plugin first time, then:**  
 3. Download others files:
