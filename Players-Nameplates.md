@@ -34,7 +34,8 @@ _Other elements have clear names and do not need to be described_
 
 `styleId` - number of code block in JSON file (from 0) or null (default style)  
 
-
+### Examples
+[Download](https://www.dropbox.com/s/ubd7x1h2xbeh1ht/CharNameplatesExamples.rar?dl=0)
 
 
 
