@@ -23,6 +23,13 @@ For determining after battle results use condition with script call
 
 ![](https://github.com/KageDesu/TestRepo/blob/master/2018-12-18_19-43-13.jpg)  
 
+### Battlers (Actors) Images in Battle  
+Image must be in 📂 img/enemies   
+Name is **Actor Character image name** + **character index**  
+_like `Actor1_1` for Harold_  
+
+⚠️ By default in standard MV resources not images for all Actors!
+
 ### Global Events  
 
 ⚠️ In multiplayer game mode `Global` events works like simple events ⚠️ 
