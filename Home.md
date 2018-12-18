@@ -10,7 +10,7 @@ Or you can ask on 💬 [Forum Thread](https://forums.rpgmakerweb.com/index.php?t
 **Game modes:**
 * [Global Network World Rules](https://github.com/KageDesu/AlphaNET/wiki/Global-Game-World-Rules) 🌐 
 * [Cooperative game mode](https://github.com/KageDesu/AlphaNET/wiki/Cooperative-Game-Mode) _(default)_
-* [Multiplayer game mode]  ⚠️ _(in development)_
+* [Multiplayer game mode](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode)  
 
 **Start make multiplayer game:**
 * [Video tutorial](https://www.youtube.com/watch?v=Vg1HTqzO22s)
