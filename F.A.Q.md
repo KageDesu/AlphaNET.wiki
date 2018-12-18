@@ -45,7 +45,7 @@ Plugin will support [Alpha ABS](https://kagedesuworkshop.blogspot.com/p/alpha-ab
 14. ### How can I implement a multiplayer game with this plugin?
 You can implement two game modes. 
 > 1. [Cooperative game mode](https://github.com/KageDesu/AlphaNET/wiki/Cooperative-Game-Mode)
-> 2. Multiplayer game mode - every player for himself, PvP, players can be on different maps. *(in development)*
+> 2. [Multiplayer game mode](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode)  
 
 15. ### Can players trade with each other?
 It is planned to do...
