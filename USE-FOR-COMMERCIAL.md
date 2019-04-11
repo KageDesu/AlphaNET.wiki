@@ -1,5 +1,4 @@
-You need **Alpha NET Pro** and buy **commercial license**...
+**For using plugin in commercial project you need purchase license for 45$.**  
+**If you want buy commercial license, email me at pheonix17@mail.ru**  
 
-More info soon... 
-
-⚠️ This page is under construction
+**With the purchase of a license you get access to the latest Alpha NET Pro build **  
