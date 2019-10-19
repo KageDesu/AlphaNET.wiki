@@ -15,4 +15,4 @@
 
 ## Inventory
  * Items and gold separated
- * Players can trade with each other *(not developed yet)* ⚠️ 
+ * Players can trade with each other
