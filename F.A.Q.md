@@ -48,7 +48,7 @@ You can implement two game modes.
 > 2. [Multiplayer game mode](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode)  
 
 15. ### Can players trade with each other?
-It is planned to do...
+Yes, since plugin build 1200  
 
 16. ### Can players be on different game maps in cooperative game mode?
 It is planned to do...
