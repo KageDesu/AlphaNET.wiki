@@ -15,8 +15,14 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | --- | --- |
 | 123 | 444 |
 
+## Alpha ABS Features  
 
-
+| Feature | Available in Build |
+| --- | --- |
+| Defense Towers | ❌ |
+| Map Encounters | ❌ |
+| Custom Map Damage PopUp's | ❌ |
+| For Of War on Map | ❌ |
 
 
 
