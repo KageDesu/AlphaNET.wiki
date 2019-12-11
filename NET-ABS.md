@@ -24,6 +24,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | AI Enemies (NPC) | ❌ |
 | uAPI | ❌ |
 | Solid Regions | ❌ |
+| Jumping | ❌ |
 
 ## User Interface 
 
