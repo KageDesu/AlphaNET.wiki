@@ -1,3 +1,4 @@
+![](https://github.com/KageDesu/TestRepo/blob/master/NET_ABS.png)  
 # Active Battle System for Alpha NET
 NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone  
 
