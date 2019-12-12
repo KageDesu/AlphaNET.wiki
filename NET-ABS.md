@@ -8,9 +8,25 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
  
 ***
 
+⚠️ NET ABS works only in [Multiplayer](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode) gamemode   
+
 # NET ABS Development List
 
-## General 
+## Network  
+
+| Name | Available |
+| --- | --- |
+| Multiplayer | ✔️ |
+| Cooperative | ❌ |
+| PvP | ✔️ |
+| PvE | ❌ |
+| Chat | ✔️ |
+| Trade| ✔️ |
+| Party Up | ❌ |
+| Party vs Party (PvP) | ❌ |
+| Party vs AI (PvE) | ❌ |
+
+## ABS General 
 
 | Name | Available |
 | --- | --- |
@@ -27,7 +43,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Solid Regions | ❌ |
 | Jumping | ❌ |
 
-## User Interface 
+## ABS User Interface 
 
 | Name | Available in Build |
 | --- | --- |
