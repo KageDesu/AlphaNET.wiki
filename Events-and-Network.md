@@ -32,6 +32,11 @@
 
 * `NET virtual` - same than NET sync for `non-global` simple events. Run same event command (next below 'NET virtual') for all players. _Does not depend on the current event_. **Can be used in Common Events**. Recommended for synchronization `self switches`, `switches` and `variables`.  
 
+* `NET setVariableSync ID` - make variable with ID synced between all players  
+When any player **changed synced variable** (`Control Variables` event command), it's **automatically send changes to all** players.  When new **player connect** to the server, his automatically **receive** synced variable value  There can be **many **synced variables  
+
+**Example**  
+>  ![](https://github.com/KageDesu/TestRepo/blob/master/2020-01-13_17-24-55.png)  
 
 ***
 
