@@ -4,7 +4,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 
 ⚠️ **In Development**, Early Access for [Patrons](https://www.patreon.com/KageDesu), only Beta version  
 
-📦 Last build: **100** _(11.12.2019)_  
+📦 Last build: **200** _(13.01.2020)_  
  
 ***
 
@@ -30,9 +30,8 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 
 | Name | Available |
 | --- | --- |
-| Plugin parameters | ❌ |
 | Mini HP bars | ❌ |
-| Spells casting | ❌ |
+| Spells casting | ✔️ |
 | `ABS:0` | ✔️  |
 | `ABS:1` | ❌ | 
 | `ABS:2` | ❌ | 
@@ -57,6 +56,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Spell Panel | ✔️|
 | UI PopUps | ❌ | 
 | Spells Descriptions | ❌ |
+| Player and Target casting bars | ✔️ |
 
 
 ## Alpha ABS Features  
@@ -91,7 +91,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `reloadParam` | ✔️ |
 | `img` | ❌ |
 | `light` | ❌ |
-| `castTimeFormula` | ❌ |
+| `castTimeFormula` | ✔️ |
 | `startSound` | ✔️ |
 | `motion` | ❌ |
 | `motionX` | ❌ |
@@ -100,10 +100,10 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `vSpeed` | ❌ |
 | `range` | ✔️ |
 | `reloadTime` | ✔️ |
-| `castTime` | ❌ |
+| `castTime` | ✔️ |
 | `needTarget` | ✔️ |
 | `radius` | ❌ |
-| `castAnim` | ❌ |
+| `castAnim` | ✔️ |
 | `lightSize` | ❌ |
 | `stack` | ❌ |
 | `stackTime` | ❌ |
@@ -121,7 +121,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `noTarget` | ❌ |
 | `motionOffset` | ❌ |
 | `castMotionOffset` | ❌ |
-| `castMotionFramees` | ❌ |
+| `castMotionFrames` | ❌ |
 | `swing` | ❌ |
 | `pierce` | ❌ |
 | `explosive` | ❌ |
