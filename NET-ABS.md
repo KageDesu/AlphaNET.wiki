@@ -31,7 +31,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Name | Available |
 | --- | --- |
 | Mini HP bars | ❌ |
-| Spells casting | ✔️ |
+| Spells casting 🆕  | ✔️ |
 | `ABS:0` | ✔️  |
 | `ABS:1` | ❌ | 
 | `ABS:2` | ❌ | 
@@ -56,7 +56,8 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Spell Panel | ✔️|
 | UI PopUps | ❌ | 
 | Spells Descriptions | ❌ |
-| Player and Target casting bars | ✔️ |
+| Player casting bar 🆕 | ✔️ |
+| Target casting bar 🆕 | ✔️ |
 
 
 ## Alpha ABS Features  
@@ -91,7 +92,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `reloadParam` | ✔️ |
 | `img` | ❌ |
 | `light` | ❌ |
-| `castTimeFormula` | ✔️ |
+| `castTimeFormula` 🆕| ✔️ |
 | `startSound` | ✔️ |
 | `motion` | ❌ |
 | `motionX` | ❌ |
@@ -100,10 +101,10 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `vSpeed` | ❌ |
 | `range` | ✔️ |
 | `reloadTime` | ✔️ |
-| `castTime` | ✔️ |
+| `castTime` 🆕| ✔️ |
 | `needTarget` | ✔️ |
 | `radius` | ❌ |
-| `castAnim` | ✔️ |
+| `castAnim` 🆕| ✔️ |
 | `lightSize` | ❌ |
 | `stack` | ❌ |
 | `stackTime` | ❌ |
