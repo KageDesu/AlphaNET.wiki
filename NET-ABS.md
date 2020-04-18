@@ -4,7 +4,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 
 ⚠️ **In Development**, Early Access for [Patrons](https://www.patreon.com/KageDesu), only Beta version  
 
-📦 Last build: **200** _(13.01.2020)_  
+📦 Last build: **300** _(18.04.2020)_  
  
 ***
 
@@ -19,25 +19,25 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Multiplayer | ✔️ |
 | Cooperative | ❌ |
 | PvP | ✔️ |
-| PvE | ❌ |
+| PvE 🆕 | ✔️ |
 | Chat | ✔️ |
 | Trade| ✔️ |
 | Party Up | ❌ |
 | Party vs Party (PvP) | ❌ |
-| Party vs AI (PvE) | ❌ |
+| Party vs AI (PvE) 🆕 | ✔️ |
 
 ## ABS General 
 
 | Name | Available |
 | --- | --- |
 | Mini HP bars | ❌ |
-| Spells casting 🆕  | ✔️ |
+| Spells casting | ✔️ |
 | `ABS:0` | ✔️  |
 | `ABS:1` | ❌ | 
 | `ABS:2` | ❌ | 
 | `ABS:3` | ❌ | 
 | Outer Settings | ✔️ |
-| AI Enemies (NPC) | ❌ |
+| AI Enemies (NPC) 🆕| ✔️ |
 | uAPI | ❌ |
 | Solid Regions | ❌ |
 | Jumping | ❌ |
@@ -56,8 +56,8 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | Spell Panel | ✔️|
 | UI PopUps | ❌ | 
 | Spells Descriptions | ❌ |
-| Player casting bar 🆕 | ✔️ |
-| Target casting bar 🆕 | ✔️ |
+| Player casting bar | ✔️ |
+| Target casting bar | ✔️ |
 
 
 ## Alpha ABS Features  
@@ -92,7 +92,7 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `reloadParam` | ✔️ |
 | `img` | ❌ |
 | `light` | ❌ |
-| `castTimeFormula` 🆕| ✔️ |
+| `castTimeFormula` | ✔️ |
 | `startSound` | ✔️ |
 | `motion` | ❌ |
 | `motionX` | ❌ |
@@ -101,10 +101,10 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `vSpeed` | ❌ |
 | `range` | ✔️ |
 | `reloadTime` | ✔️ |
-| `castTime` 🆕| ✔️ |
+| `castTime` | ✔️ |
 | `needTarget` | ✔️ |
 | `radius` | ❌ |
-| `castAnim` 🆕| ✔️ |
+| `castAnim` | ✔️ |
 | `lightSize` | ❌ |
 | `stack` | ❌ |
 | `stackTime` | ❌ |
@@ -135,6 +135,51 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | `landmineTime` | ❌ |
 | `landmineTimeOnly` | ❌ |
 
+## Enemies ABS Parameters
+
+| Name| Available in Build |
+| --- | --- |
+| `viewRadius` | ✔️ |
+| `returnRadius` | ✔️ |
+| `escapeOnBattle` | ❌ |
+| `canSearch` | ❌ |
+| `noFight` | ❌ |
+| `reviveTime` | ❌ |
+| `regen` | ❌ |
+| `slow` | ✔️ |
+| `agressive` | ❌ |
+| `noMove` | ❌ |
+| `noEmote` | ✔️ |
+| `cEonStart` | ❌ |
+| `cEonEnd` | ❌ |
+| `cEonDeath` | ❌ |
+| `returnType` | ✔️ |
+| `ignoreObstacles` | ❌ |
+| `teamId` | ❌ |
+| `rage` | ❌ |
+| `heavy` | ❌ |
+| `showHP` | ❌ |
+| `motion` | ❌ |
+| `motionX` | ❌ |
+| `motionWait` | ❌ |
+| `faceName` | ✔️ |
+| `faceIndex` | ✔️ |
+| `HPBarStyle` | ❌ |
+| `cEinBattle` | ❌ |
+| `level` | ❌ |
+| `noFightIfLvlBelow` | ❌ |
+| `runAwayIfLvlBelow` | ❌ |
+| `cEvIfLvlNotSame` | ❌ |
+| `levelRange` | ❌ |
+| `supportSkillId` | ❌ |
+| `barrierElemId` | ❌ |
+| `barrierHp` | ❌ |
+| `tVisor` | ❌ |
+| `sideVisor` | ❌ |
+| `teleportDist` | ❌ |
+| `teleportOut` | ❌ |
+| `teleportRest` | ❌ |
+| `teleportRate` | ❌ |
 
 ***
 
