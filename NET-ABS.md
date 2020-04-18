@@ -83,7 +83,12 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 | No Target Weapons | ❌ |
 | Firearms | ❌ |
 | Terrax Lighting Support| ❌ |
-
+| Absorb Barriers | ❌ |
+| Teleport Ability | ❌ |
+| Support Ally Ability | ❌ |
+| Enemy Vision | ❌ |
+| Enemy Level System | ❌ |
+| Visual Chests, Loot, Inventory | ❌ |
 
 ## Skills ABS Parameters  
 
