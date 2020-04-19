@@ -10,6 +10,10 @@ NET ABS is [Alpha ABS](https://github.com/KageDesu/Alpha-ABS) clone
 
 ⚠️ NET ABS works only in [Multiplayer](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode) gamemode   
 
+If you want fight against monsters in party, turn on `Only PvE` plugin parameter. Gamemode must be `Multiplayer`
+
+![](https://github.com/KageDesu/TestRepo/blob/master/2020-04-18_13-45-26.png)
+
 # NET ABS Development List
 
 ## Network  
