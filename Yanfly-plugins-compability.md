@@ -7,7 +7,8 @@ _Thanks **Elsa** from [RpgMakerWeb forum](https://forums.rpgmakerweb.com) for th
 ### Plugin list with issues    
 
 1. **Battle Engine Core**
-_Yanfly's Battle Engine Core has to be turned off. If you have it turned on, battles do load but any player connecting to the host does not get updates on health/mana usage. I.E. If player 1 takes damage from a monster, player 2 doesn't see this. So for now, Battle Engine Core has to be turned off (this includes any plugins that require it as well)._
+_Yanfly's Battle Engine Core has to be turned off. If you have it turned on, battles do load but any player connecting to the host does not get updates on health/mana usage. I.E. If player 1 takes damage from a monster, player 2 doesn't see this. So for now, Battle Engine Core has to be turned off (this includes any plugins that require it as well)._  
+⚠️ Works well in [Multiplayer GameMode](https://github.com/KageDesu/AlphaNET/wiki/Multiplayer-Game-Mode) 
 
 2. **Victory Aftermath**
 _Yanfly's Victory Aftermath plugin has to be turned off. If you have it enabled when a battle is won it desyncs everyone that isn't the host, and the host gets stuck "waiting for players." So something is conflicting in there. This means that the Aftermath Level Up plugin also has to be turned off._
